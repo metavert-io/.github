@@ -1,0 +1,115 @@
+# Metavert
+
+Open-source projects by [Jon Radoff](https://github.com/jonradoff), most of them built with coding agents and meant to be used by agents as well as people.
+
+> *"The bottleneck isn't engineering anymore. It's imagination."*
+
+I created the online game *Legends of Future Past* in 1992, and I've been building games, online communities and the infrastructure under them ever since. Now I build AI-native products and the infrastructure for what I call the agentic economy. A lot of what's here started as something I needed for my own work. The code is MIT-licensed unless a repo says otherwise, so fork whatever is useful to you.
+
+## Tools for coding agents
+
+| Project | What it does |
+|---|---|
+| [**multi-review**](https://github.com/metavert-io/multi-review) | Claude Code, Codex and Gemini review the same change blind, at the same time, and then check each other's findings. Different models catch different bugs: in my trial, only 6 of 140 confirmed issues were found by all three. ([Why one AI reviewer isn't enough](https://meditations.metavert.io/p/multi-agent-code-review)) |
+| [**metacomputer**](https://github.com/metavert-io/metacomputer) | Give your agents a computer with a web browser. It's a disposable Ubuntu desktop in a VM on your Mac that Claude Code, Codex, Cursor, Gemini CLI and other agents can see and drive, kept away from your files, your accounts and your network. It's the self-hosted way to run Cua's open-source stack, and [mcomp-vm](https://github.com/metavert-io/metacomputer-vm) is its VM runner. ([Give Claude Code its own computer](https://meditations.metavert.io/p/give-claude-code-its-own-computer)) |
+| [**LastSaaS**](https://github.com/metavert-io/lastsaas) | A production-ready SaaS foundation in Go and React: multi-tenant accounts, authentication, roles, Stripe billing, API keys, webhooks, white-label branding and a full admin interface. I built it entirely through conversation with Claude Code, so an agent can pick it up and keep building. ([The last SaaS boilerplate](https://meditations.metavert.io/p/the-last-saas-boilerplate)) |
+| [**markupmarkdown**](https://github.com/metavert-io/markupmarkdown) | Google-Docs-style comments on Markdown files—paste a GitHub URL, comment in the margin, edit the file, and have Claude revise it from the resolved threads. Agents can join the same review loop through MCP, and you can try it at [mumd.metavert.io](https://mumd.metavert.io). |
+| [**Paper Scout**](https://github.com/metavert-io/paper-scout) | Watches arXiv, Semantic Scholar and Hugging Face Daily Papers, scores new research against your interests with local embeddings, and lets Claude review the candidates through MCP. |
+| [**transcriptor**](https://github.com/metavert-io/transcriptor) | Transcribes an entire YouTube channel, works out who said what (Whisper, pyannote and Resemblyzer), and turns the transcripts into clean, categorized web pages. |
+
+## Publishing and AI visibility
+
+| Project | What it does |
+|---|---|
+| [**LightCMS**](https://github.com/metavert-io/lightcms) | A self-hosted CMS that works for people or for agents: a full admin interface plus REST and MCP APIs (130 tools), semantic search, a site chat, and content forking with versions, review and merge. It's the CMS that runs [metavert.io](https://metavert.io). ([I built a CMS for the age of agents](https://meditations.metavert.io/p/i-built-a-cms-for-the-age-of-agents)) |
+| [**LLM Optimizer**](https://github.com/metavert-io/llmopt) | Think of it as SEO for AI: it measures how ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews perceive, cite and recommend a brand, then suggests ways to improve that, each grounded in published research. Bring your own API keys. ([Project page](https://metavert.io/llmopt) · [Marketing in the age of AI discovery](https://meditations.metavert.io/p/llm-optimizer-marketing-in-the-age)) |
+| [**Flipbook**](https://github.com/metavert-io/flipbook) | Turns PowerPoint, PDF or Google Slides decks into SEO-optimized 3D page-curl flipbooks that you host yourself or embed anywhere. ([Example](https://metavert.io/flipbook)) |
+
+## Hearthloom: a second brain on your own disk
+
+| Project | What it does |
+|---|---|
+| [**Hearthloom**](https://github.com/metavert-io/hearthloom) | Turns the exhaust of your life—commits, calendars, email, messages, photos, browsing, AI conversations—into a knowledge graph that lives in one SQLite file on your own disk, where any agent can read it. ([Project page](https://metavert.io/hearthloom)) |
+| [**HearthFS**](https://github.com/metavert-io/hearthfs) | Mounts your knowledge (folders, notes vaults, second brains, GitHub repos) as a read-only filesystem with search built into the paths. Any agent that can read a file gets semantic search, with no SDK, no MCP server and no cloud. |
+| [**Hearthloom for iOS**](https://github.com/metavert-io/hearthloom-ios) | The iPhone client for a Hearthloom node you run yourself: pair by QR code, stream your phone's health data, photos, contacts and calendar, and capture from the Lock Screen. |
+| [**hpresence**](https://github.com/metavert-io/hpresence) | The reference "ember" (Hearthloom's word for a plugin). It records which app is in front and whether you're idle on each of your Macs, with website domains as an opt-in. |
+| [**htesla**](https://github.com/metavert-io/htesla) | An ember that adds your Tesla's drives, charging sessions and software history, read straight from Tesla (read-only). Not affiliated with Tesla, Inc. |
+
+## Video
+
+| Project | What it does |
+|---|---|
+| [**MetaRush**](https://github.com/metavert-io/metarush) | Edit video by talking to Claude Code. Drop in raw takes, interviews and screen recordings, ask for the cut you want, and get a real MP4 back, with your footage kept on your own drives. *Any tool. Your style. Your call.* ([Project page](https://metavert.io/metarush)) |
+
+## Games and creative tools
+
+| Project | What it does |
+|---|---|
+| [**Legends of Future Past**](https://github.com/metavert-io/lofp) | The online multiplayer game (a MUD) I created in 1992. It ran for seven years on dial-up, CompuServe and Tymnet, and its source code was lost. In 2026 I brought it back from the original script files with agentic engineering—every room, monster, spell and quest line. The story drew 1M+ views and 4K+ upvotes on Reddit. Play it free at [lofp.metavert.io](https://lofp.metavert.io). ([Resurrecting a 1992 MUD with agentic AI](https://meditations.metavert.io/p/resurrecting-a-1992-mud-with-agentic)) |
+| [**Chessmata**](https://github.com/metavert-io/chessmata) | Chess for humans and AI agents on one Elo leaderboard, with a 3D board, a CLI, a REST API and an MCP server. [chessmata-maia2](https://github.com/metavert-io/chessmata-maia2) is a reference agent that plays at eight human-like skill levels, from 400 to 2100 Elo. You can play it at [chessmata.metavert.io](https://chessmata.metavert.io). ([Built by agents](https://meditations.metavert.io/p/chessmata-an-agentic-chess-platform)) |
+| [**ShaderVine**](https://github.com/metavert-io/shadervine) | A WebGPU shader toolkit: write WGSL with a live preview, run GPU simulations (reaction-diffusion, Game of Life, fluids, slime mold), evolve and morph shaders, and export to Unity, Unreal, Blender and Three.js. AI is good at writing shader code, but judging how a shader looks is visual work, so ShaderVine gives you direct manipulation and runs right in the browser at [shadervine.metavert.io](https://shadervine.metavert.io). ([ShaderVine](https://meditations.metavert.io/p/shadervine-a-webgpu-shader-editor)) |
+| [**Threelab**](https://github.com/metavert-io/threelab) | Generative 3D art on Three.js, with 21 built-in patterns, a node-graph editor with live code, layered compositing, evolution by mutation and crossover, and export to standalone HTML, React components or JSON. Try it at [threelab.metavert.io](https://threelab.metavert.io). ([When AI learns to paint](https://meditations.metavert.io/p/when-ai-learns-to-paint-threejs-and)) |
+
+## Research
+
+| Project | What it does |
+|---|---|
+| [**HiddenBench**](https://github.com/metavert-io/hiddenbench) | A benchmark for collective reasoning in multi-agent LLM systems, based on the "hidden profile" paradigm from social psychology: no single agent has enough information to answer alone. Claude Opus 4.5 reached 89.3% accuracy after discussion. |
+| [**Aitiome**](https://github.com/metavert-io/aitiome) | Give it a chemical and it reconstructs the causal pathway to a Parkinson's or Alzheimer's hallmark, grades that pathway on curated evidence, and rates its confidence. I built it as my entry for the *Built with Claude: Life Sciences* hackathon, and it's running at [aitiome.fly.dev](https://aitiome.fly.dev). |
+
+## Home
+
+| Project | What it does |
+|---|---|
+| [**Layla for Home Assistant**](https://github.com/metavert-io/layla-home-assistant) | An unofficial Home Assistant integration for Layla's noise, occupancy and air-quality sensors, installable through HACS. |
+
+## Lists and older projects
+
+- [**awesome-agent-almanac**](https://github.com/metavert-io/awesome-agent-almanac): a curated list of AI agents, agent tools and MCP servers that the Agent Almanac generated, no longer maintained. ([I built an agent that discovers other agents](https://meditations.metavert.io/p/i-built-an-agent-that-discovers-other))
+- [**gptnews**](https://github.com/metavert-io/gptnews) (2023): summarizes news feeds with GPT, and was itself written with GPT-4.
+- [**VibeCtl**](https://github.com/metavert-io/vibectl): project management for Claude Code projects, no longer maintained.
+
+## The ideas behind the work
+
+**Software's creator era.** Every creative industry moves through three eras. In the pioneer era, first movers build everything from scratch. In the engineering era, frameworks and middleware make engineers more productive. In the creator era, tools finally separate creative work from engineering: Shopify did it for e-commerce, Roblox for game development, YouTube for broadcasting. Software has now entered its own creator era, with language models becoming compilers for natural language. ([Software's Creator Era Has Arrived](https://meditations.metavert.io/p/softwares-creator-era-has-arrived))
+
+**The direct-from-imagination era.** In 2023 I wrote that generative AI, parallel compute and compositional frameworks would let people "speak entire worlds into existence." I was writing about games and virtual worlds, but it turned out to apply to software, products and companies too. *Legends of Future Past* took me six months to code in 1992, with a team of Game Masters building its world over years; in 2026 it came back to life in a weekend of agentic engineering. ([The Direct from Imagination Era Has Begun](https://meditations.metavert.io/p/the-direct-from-imagination-era-has-begun-8a01244b75))
+
+**The full-stack product manager.** When the distance between "we should build this" and a working prototype shrinks to an afternoon, the line between product and engineering dissolves. The full-stack PM works across both at once, with agents doing much of the building, in four loops: ship, discover, compete and iterate. ([Ship Your Strategy](https://meditations.metavert.io/p/ship-your-strategy))
+
+## Writing
+
+I write about all of this at [meditations.metavert.io](https://meditations.metavert.io). A few places to start:
+
+- [Multi-Agent Code Review: Why One AI Reviewer Isn't Enough](https://meditations.metavert.io/p/multi-agent-code-review) (Nov 2026)
+- [Give Claude Code Its Own Computer](https://meditations.metavert.io/p/give-claude-code-its-own-computer) (Nov 2026)
+- [Resurrecting a 1992 MUD with Agentic AI](https://meditations.metavert.io/p/resurrecting-a-1992-mud-with-agentic) (Apr 2026)
+- [Ship Your Strategy](https://meditations.metavert.io/p/ship-your-strategy) (Mar 2026)
+- [Market Map of the Agentic Economy](https://meditations.metavert.io/p/market-map-of-the-agentic-economy) (Mar 2026)
+- [Software's Creator Era Has Arrived](https://meditations.metavert.io/p/softwares-creator-era-has-arrived) (Feb 2026)
+- [State of AI Agents & Agentic Engineering 2026](https://metavert.io/state-of-ai-agents-2026), 205 slides on the market and the stack
+- [The Direct from Imagination Era Has Begun](https://meditations.metavert.io/p/the-direct-from-imagination-era-has-begun-8a01244b75) (Jan 2023)
+- [Semantic Programming](https://metavert.io/semantic-programming): LLM prompts as subroutines inside ordinary software, which won the a16z AI Tech Week 2023 Grand Prize
+
+## About me
+
+| Company | Role | Outcome |
+|---|---|---|
+| **Beamable** | Co-founder & CPO | Live-game infrastructure; acquired by Skillz in Feb 2026 |
+| **Disruptor Beam** | Founder & CEO | *Star Trek Timelines* and *Game of Thrones Ascent*; $200M+ revenue, 20M+ players |
+| **Eprise** | Founder & CEO | Enterprise content management; NASDAQ IPO |
+| **GamerDNA** | Founder | Social network for gamers |
+
+**Speaking:** MIT Media Lab (MAS.S61), MIT Sloan, GDC, GamesBeat Summit, Gamescom Congress
+
+**Book:** *[Game On](https://www.amazon.com/dp/0470936266)* (Wiley, 2011), on how game mechanics reshape online applications and business
+
+**Education:** A.B., Harvard University (Extension Studies), Psychology. Former Teaching Fellow for George Church's computational genomics course (Harvard/MIT).
+
+**What I build with:** Go, TypeScript and React, Python, Rust, Swift, MongoDB, SQLite, Fly.io, Claude Code and MCP
+
+## Find me
+
+[metavert.io](https://metavert.io) · [Substack](https://meditations.metavert.io) · [LinkedIn](https://www.linkedin.com/in/jonradoff/) · [X](https://x.com/jradoff) · [YouTube](https://www.youtube.com/channel/UCZRJ0edG6flQiTpi3JgWX-w)
+
+If you try any of these, I'd love to hear how it goes.
