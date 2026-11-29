@@ -1,6 +1,6 @@
 # Metavert
 
-Open-source projects by [Jon Radoff](https://github.com/jonradoff), most of them built with coding agents and meant to be used by agents as well as people.
+Open-source projects by [Jon Radoff](https://github.com/jonradoff), most meant to be used by AI agents as well as people.
 
 > *"The bottleneck isn't engineering anymore. It's imagination."*
 
