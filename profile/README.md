@@ -59,7 +59,7 @@ I created the online game *Legends of Future Past* in 1992, and I've been buildi
 
 ## Mathematics
 
-Results on open Erdős problems, worked out with a team of AI agents: Claude Code leads, and Codex and Gemini propose lemmas and review the work blind. I direct the work and I'm responsible for the results. Each repo has the proof, a script that reruns every check, and a Zenodo DOI.
+Results on open Erdős problems and on problems listed as open on Left to Solve, worked out with a team of AI agents: Claude Code leads, and Codex and Gemini propose lemmas and review the work blind. I direct the work and I'm responsible for the results. Each repo has the proof, a script that reruns every check, and a Zenodo DOI.
 
 | Project | What it does |
 |---|---|
@@ -67,6 +67,7 @@ Results on open Erdős problems, worked out with a team of AI agents: Claude Cod
 | [**Erdős&nbsp;#609&nbsp;for&nbsp;four&nbsp;colors**](https://github.com/metavert-io/erdos-609-f4) | A Lean 4 proof, checked end to end by the kernel, that f(4) = 7: every 4-coloring of the edges of K₁₇ has a monochromatic odd cycle of length at most 7. It verifies ipezygj's claim from November 2026. |
 | [**Erdős&nbsp;#132&nbsp;for&nbsp;eleven&nbsp;points**](https://github.com/metavert-io/erdos-132-n11) | Every 11 points in the plane have two distinct distances that each occur at least once and at most 11 times. The computer-assisted proof is exact and reproducible, and it doesn't rely on Wei's classification of five-distance sets. |
 | [**Erdős&nbsp;#1045&nbsp;for&nbsp;seven&nbsp;points**](https://github.com/metavert-io/erdos-1045-n7) | A computer-assisted proof that the regular heptagon maximizes the product of pairwise distances among seven points of diameter at most 2, a case of a 1958 problem of Erdős, Herzog and Piranian. |
+| [**Following&nbsp;the&nbsp;Light**](https://github.com/metavert-io/following-the-light) | Lean 4 proofs, checked end to end by the kernel, of eight ray-tracing and 3D geometry problems from MathOverflow that Left to Solve listed as open: voxel ray traversal, what a light inside a polyhedron sees, solid angles, Snell's law on step media (a disproof), confocal caustics, two shadows of a 9-simplex and the discrepancy of sample points in a pixel. It also has Levi's planar illumination theorem, nine reusable Lean toolkits and a two-minute video. |
 
 ## Home
 
