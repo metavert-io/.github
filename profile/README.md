@@ -57,6 +57,17 @@ I created the online game *Legends of Future Past* in 1992, and I've been buildi
 | [**HiddenBench**](https://github.com/metavert-io/hiddenbench) | A benchmark for collective reasoning in multi-agent LLM systems, based on the "hidden profile" paradigm from social psychology: no single agent has enough information to answer alone. Claude Opus 4.5 reached 89.3% accuracy after discussion. |
 | [**Aitiome**](https://github.com/metavert-io/aitiome) | Give it a chemical and it reconstructs the causal pathway to a Parkinson's or Alzheimer's hallmark, grades that pathway on curated evidence, and rates its confidence. I built it as my entry for the *Built with Claude: Life Sciences* hackathon, and it's running at [aitiome.fly.dev](https://aitiome.fly.dev). |
 
+## Mathematics
+
+Results on open Erdős problems, worked out with a team of AI agents: Claude Code leads, and Codex and Gemini propose lemmas and review the work blind. I direct the work and I'm responsible for the results. Each repo has the proof, a script that reruns every check, and a Zenodo DOI.
+
+| Project | What it does |
+|---|---|
+| [**Erdős #504 for 33 points**](https://github.com/metavert-io/erdos-504-n33) | Every 33 points in the plane span an angle of at least 9π/11, so the smallest possible largest angle is 9π/11 for 33 to 40 points. Sendov's 1995 proof of the general formula has a gap, which left 33 to 38 open. The proof builds on Noah Puckett's reduction, and its computer part is 23 SAT cases certified by the verified checker cake_lpr. |
+| [**Erdős #609 for four colors**](https://github.com/metavert-io/erdos-609-f4) | A Lean 4 proof, checked end to end by the kernel, that f(4) = 7: every 4-coloring of the edges of K₁₇ has a monochromatic odd cycle of length at most 7. It verifies ipezygj's claim from November 2026. |
+| [**Erdős #132 for eleven points**](https://github.com/metavert-io/erdos-132-n11) | Every 11 points in the plane have two distinct distances that each occur at least once and at most 11 times. The computer-assisted proof is exact and reproducible, and it doesn't rely on Wei's classification of five-distance sets. |
+| [**Erdős #1045 for seven points**](https://github.com/metavert-io/erdos-1045-n7) | A computer-assisted proof that the regular heptagon maximizes the product of pairwise distances among seven points of diameter at most 2, a case of a 1958 problem of Erdős, Herzog and Piranian. |
+
 ## Home
 
 | Project | What it does |
