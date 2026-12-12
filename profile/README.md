@@ -76,7 +76,7 @@ Open-source tools that came out of this work, for anyone doing machine-checked m
 | [**proof-compiler**](https://github.com/metavert-io/proof-compiler) | An optimizing compiler for computer proofs of finite combinatorial claims: it rewrites a claim stated as a SAT problem to make its proof smaller, has every version's certificate checked by the verified checker cake_lpr, and says what each shortcut asks a reader to trust. |
 | [**satq**](https://github.com/metavert-io/satq) | A machine-wide job queue for solver runs on a Mac shared by several AI agents: at most N jobs at once, each starts only when there's memory for it (and holds no slot while it waits), and a hard time limit stops the job's whole process tree. |
 
-### Lean Solutions
+### Solutions
 
 Each repo has the proof, a script that reruns every check, and a Zenodo DOI.
 
